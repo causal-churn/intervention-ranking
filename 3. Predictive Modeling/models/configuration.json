@@ -1,0 +1,19 @@
+{
+  "seed": 20260906,
+  "background_n": 16,
+  "permutations": 8,
+  "explained_split": "train",
+  "training_n": 4930,
+  "output": "predict_proba",
+  "normalization": "max within scenario",
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "thresholds": {
+    "LightGBM": 0.35000000000000003,
+    "BalancedRandomForest": 0.38
+  },
+  "threshold_rule": "F0.5 with recall >= 0.7",
+  "manifest_verified": true
+}

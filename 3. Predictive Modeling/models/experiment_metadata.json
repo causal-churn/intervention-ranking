@@ -1,0 +1,12 @@
+{
+  "seed": 20260906,
+  "thresholds": {
+    "LightGBM": 0.35000000000000003,
+    "BalancedRandomForest": 0.38
+  },
+  "threshold_rule": "F0.5 with recall >= 0.7",
+  "discount": 0.05,
+  "provenance": "Supplied partition IDs and labels verified; ranking generation provenance still requires confirmation.",
+  "action_file_sha256": "55da144954fc15a3fd257446f2c02f2c7da492ffb1174d94f24bc2755e5b9ea6",
+  "data_file_sha256": "733d270d139c26d052ac644dc6f092c994aa308fa319e1262297cbd7a7ecdf01"
+}
