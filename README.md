@@ -1,4 +1,4 @@
-# Causal Effect-Based Prioritization of Customer Churn Interventions
+# Causal Effect-Based Prioritization of Customer Retention Interventions
 
 Research code and experimental results accompanying the manuscript **Causal Effect-Based Prioritization of Customer Retention Interventions: A Comparison with Structural and Predictive Ranking Strategies**.
 
