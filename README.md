@@ -86,9 +86,7 @@ Use compatible package versions, particularly when loading serialized models. Ca
 
 Open the notebooks in JupyterLab and follow the workflow above. Before execution, inspect the input and output path definitions in each notebook and adapt them to your local directory layout. Several notebooks use relative paths or expect files in their working directory rather than the repository's organized subdirectories.
 
-The supplied partitions should be retained to preserve the experimental split. Intermediate intervention catalogues require the actionability assessment and ranking assembly described in the manuscript; the notebooks do not constitute a fully automated end-to-end pipeline.
-
-The ATC/CER notebook additionally references `Recommended Interventions.xlsx`, which is not included in this repository snapshot. Restore this input from the original experiment before rerunning that notebook. Predictive model training generates `experiment_metadata.json` and `split_manifest.csv`, which are required by downstream notebooks but are not included in the supplied archive. Retain these files together with the corresponding trained models. Use the final combined SR/CER/PR ranking workbook as the intervention simulation input.
+The supplied partitions should be retained to preserve the experimental split. 
 
 Existing Excel results and figures can be inspected without retraining the models or rerunning the bootstrap analyses.
 
