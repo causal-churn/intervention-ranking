@@ -96,8 +96,8 @@ Existing Excel results and figures can be inspected without retraining the model
 
 Please cite the accompanying manuscript when using this research code or experimental results. Publication details and DOI will be added when available.
 
-The underlying dataset is the IBM Telco Customer Churn sample dataset. Its original attribution and applicable redistribution terms should be respected.
+The underlying dataset is the IBM Telco Customer Churn sample dataset: https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv
 
 ## License
 
-No software license has been specified in this repository snapshot.
+A repository license has not yet been specified. The original dataset and third-party software remain subject to their respective terms and licenses.
